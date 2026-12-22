@@ -74,8 +74,10 @@ export function Preloader({ onDone }: { onDone: () => void }) {
 }
 
 const LINKS = [
+  { href: "#about", label: "About" },
   { href: "#apps", label: "Apps" },
   { href: "#expertise", label: "Expertise" },
+  { href: "#career", label: "Career" },
   { href: "#journey", label: "0 → Unicorn" },
 ];
 

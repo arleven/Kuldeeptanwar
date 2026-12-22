@@ -169,7 +169,7 @@ export default function Hero({ ready }: { ready: boolean }) {
             className="glass mb-8 inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-sm text-fog"
           >
             <span className="relative flex size-2"><span className="absolute inset-0 animate-ping rounded-full bg-green-500" /><span className="relative size-2 rounded-full bg-green-500" /></span>
-            Available for new projects
+            Founder @ Arleven Studios · Available for projects
           </motion.div>
           <h1 className="text-[clamp(46px,6.6vw,100px)] font-extrabold">
             <span className="block overflow-hidden pb-[0.06em]"><motion.span className="inline-block" {...line(0.15)}>I build</motion.span></span>
@@ -180,7 +180,7 @@ export default function Hero({ ready }: { ready: boolean }) {
             initial={{ opacity: 0, y: 30 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ duration: 1, ease: EASE, delay: 0.6 }}
             className="mb-10 mt-8 max-w-[540px] text-lg text-fog md:text-xl"
           >
-            App development specialist with <b className="text-white">12+ years</b> of experience and <b className="text-white">$100M+ in product value</b>. I take startups from <b className="text-white">0 to unicorn</b>.
+            Mobile app specialist with <b className="text-white">12+ years</b> of experience, <b className="text-white">100+ apps</b> launched and <b className="text-white">$100M+ in product value</b>. I take startups from <b className="text-white">0 to unicorn</b>.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 30 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ duration: 1, ease: EASE, delay: 0.75 }} className="flex flex-wrap gap-3">
             <Button href="#apps">See my apps ↓</Button>

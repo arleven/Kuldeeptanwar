@@ -64,9 +64,9 @@ function Counter({ to, prefix = "", suffix = "", dec = 0 }: { to: number; prefix
 export function Stats() {
   const items = [
     { to: 12, suffix: "+", label: "Years building apps" },
+    { to: 100, suffix: "+", label: "Apps launched" },
     { to: 100, prefix: "$", suffix: "M+", label: "Product value created" },
     { to: 190, suffix: "K+", label: "App Store ratings" },
-    { to: 4.8, dec: 1, suffix: "★", label: "Top App Store rating" },
   ];
   return (
     <section className="py-32">
@@ -91,7 +91,7 @@ export function AppsIntro() {
     <section ref={ref} id="apps" className="relative pb-24 pt-40">
       <div className="mx-auto max-w-[1240px] px-6 md:px-8">
         <Eyebrow>Selected work</Eyebrow>
-        <SplitHeading text="Apps I've" accent="built." className="text-[clamp(48px,8vw,120px)] font-extrabold" />
+        <SplitHeading text="Apps I've helped" accent="shape." className="text-[clamp(48px,8vw,120px)] font-extrabold" />
         <Reveal delay={0.2}>
           <p className="mt-6 max-w-xl text-lg text-fog md:text-xl">
             Rated by more than 190,000 people on the App Store, across AI, social, music and education. Each one shows a different side of what I do. Scroll through them and play with the demos.
@@ -231,8 +231,8 @@ export function Journey() {
 
 /* ---------------- Tech stack ---------------- */
 export function Stack() {
-  const a = ["Swift", "SwiftUI", "Kotlin", "Flutter", "React Native", "Firebase", "Node.js", "Python"];
-  const b = ["AWS", "Google Cloud", "OpenAI / LLMs", "Stable Diffusion", "Core ML", "StoreKit", "WebRTC", "Figma"];
+  const a = ["Swift", "SwiftUI", "Objective-C", "UIKit", "Flutter", "React Native", "Firebase", "GraphQL", "Realm"];
+  const b = ["AWS AppSync", "Google APIs", "OpenAI / LLMs", "Core ML", "StoreKit", "A/B testing", "CI/CD", "Git & Bitbucket", "Crashlytics"];
   const pill = (t: string) => (
     <span key={t} className="mr-3 rounded-full border border-line bg-white/[0.035] px-7 py-4 text-lg font-medium transition hover:bg-white hover:text-ink">{t}</span>
   );
@@ -272,8 +272,7 @@ export function Contact() {
         <Reveal delay={0.2}><p className="mx-auto mb-14 mt-8 max-w-xl text-xl text-fog">Tell me about your product. I reply to every serious inquiry within 24 hours.</p></Reveal>
         <Reveal delay={0.3}>
           <Magnetic strength={0.5}>
-            {/* EDIT: Kuldeep's real email */}
-            <a href="mailto:hello@example.com" className="group relative isolate grid size-44 place-items-center overflow-hidden rounded-full bg-white text-lg font-semibold text-ink transition-colors duration-500 hover:text-white md:size-52">
+            <a href="mailto:kuldeeptanwar1007@gmail.com" className="group relative isolate grid size-44 place-items-center overflow-hidden rounded-full bg-white text-lg font-semibold text-ink transition-colors duration-500 hover:text-white md:size-52">
               <span className="absolute inset-0 -z-10 scale-0 rounded-full bg-gradient-to-br from-violet to-cyan transition-transform duration-500 ease-snap group-hover:scale-100" />
               Say hello →
             </a>
@@ -293,10 +292,9 @@ export function Footer() {
       <div className="mx-auto flex max-w-[1240px] flex-wrap justify-between gap-4 px-6 text-sm text-fog md:px-8">
         <div>© {new Date().getFullYear()} Kuldeep Tanwar</div>
         <div className="flex gap-6">
-          {/* EDIT: real profile links */}
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" className="hover:text-white">LinkedIn</a>
-          <a href="https://github.com/" target="_blank" rel="noopener" className="hover:text-white">GitHub</a>
-          <a href="https://x.com/" target="_blank" rel="noopener" className="hover:text-white">X</a>
+          <a href="https://www.linkedin.com/in/kuldeep-tanwar-apps/" target="_blank" rel="noopener" className="hover:text-white">LinkedIn</a>
+          <a href="https://arleven.com/" target="_blank" rel="noopener" className="hover:text-white">Arleven Studios</a>
+          <a href="mailto:kuldeeptanwar1007@gmail.com" className="hover:text-white">Email</a>
         </div>
       </div>
       <div ref={ref} className="mt-10 flex justify-center pb-4 font-display text-[11vw] font-extrabold leading-[0.95] tracking-tighter">

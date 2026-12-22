@@ -8,10 +8,10 @@ const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-head
 export const metadata: Metadata = {
   title: "Kuldeep Tanwar — App Development Specialist",
   description:
-    "Kuldeep Tanwar builds world-class iOS and Android apps. 12+ years of experience, $100M+ in product value. Taking startups from 0 to unicorn.",
+    "Kuldeep Tanwar, founder of Arleven Studios, builds the world's best mobile apps. 12+ years, 100+ apps launched, $100M+ in product value. Taking startups from 0 to unicorn.",
   openGraph: {
     title: "Kuldeep Tanwar — I build the world's best apps",
-    description: "12+ years. $100M+ in product value. From 0 to unicorn.",
+    description: "12+ years. 100+ apps. $100M+ in product value. From 0 to unicorn.",
     images: ["/assets/kuldeep.png"],
   },
   icons: { icon: "/assets/kuldeep.png" },
