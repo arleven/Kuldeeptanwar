@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #07070a;
+  --color-ink-2: #0e0e13;
+  --color-fog: #9b9ba8;
+  --color-line: rgb(255 255 255 / 0.09);
+  --color-violet: #8b5cf6;
+  --color-cyan: #22d3ee;
+  --font-display: var(--font-head), system-ui, sans-serif;
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.7, 0, 0.2, 1);
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-spin-slow: spin 18s linear infinite;
+  --animate-blink: blink 1s steps(1) infinite;
+  --animate-eq: eq 0.8s ease-in-out infinite alternate;
+  --animate-pulse-ring: pulse-ring 1.8s ease-out infinite;
+  --animate-ang: ang 5s linear infinite;
+
+  @keyframes float { 50% { translate: 0 -14px; rotate: 3deg; } }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @keyframes eq { from { transform: scaleY(0.15); } to { transform: scaleY(1); } }
+  @keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 currentColor; } 100% { box-shadow: 0 0 0 16px transparent; } }
+  @keyframes ang { to { --ang: 360deg; } }
+}
+
+@property --ang { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+
+@layer base {
+  html { background: var(--color-ink); color: #f4f4f7; -webkit-font-smoothing: antialiased; }
+  body { overflow-x: hidden; }
+  ::selection { background: var(--color-violet); color: white; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; line-height: 1; font-variation-settings: "opsz" 96; }
+  .font-display { font-variation-settings: "opsz" 96; }
+}
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@utility text-grad {
+  background: linear-gradient(100deg, var(--color-violet), var(--color-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(255 255 255 / 0.08);
+}
+@utility glass {
+  background: rgb(16 16 22 / 0.7);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (pointer: fine) { body.has-cursor, body.has-cursor a, body.has-cursor button { cursor: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
